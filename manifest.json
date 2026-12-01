@@ -29,6 +29,7 @@
     "data_pipeline/acquisition.py": "ad7fe948f4eb7cee6c0dc184b48ca909c2e1b7826de2ca2866ebb62b421311be",
     "data_pipeline/assemble.py": "bf3f7a875cec42091f60abeb560936f3223cebd505e08fb553f1a0be4c74893a",
     "data_pipeline/preparation.py": "f06926e624c78aefd9b0879f2bb9c75bf1f673aeba63dca6ad43de1e8a7aa91d",
+    "docs/WikiFlow_Final_Presentation.pdf": "b050fc984eb46a1ac31b4e03a45834bdf77492087401dc666852e59802980506",
     "docs/methodology.md": "8b12ee24566efc5d90f4d8e82a7d71a220272465cd38a4dab47d8c8e2b3198eb",
     "docs/pipeline.md": "387bdf05949fe8f813a4e51ad3ac5e572a28bd0c04436d6e66e6f2db336e6f6d",
     "features/README.md": "699ac620bd26267d3764dd9de3f8a5fe15758a3b1d81a8349176cc07c0207a56",
