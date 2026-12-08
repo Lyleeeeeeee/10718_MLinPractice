@@ -1,0 +1,88 @@
+survey,position,title,source,surged,answer,need,substantial,interest
+S01,1,Batik,volume_only,0,No — it is up to date,0,0,2.0
+S01,2,Daniela Amodei,volume_only,0,Yes — minor update needed,1,0,5.0
+S01,3,Chinese room,volume_only,0,No — it is up to date,0,0,4.0
+S01,4,DALL-E,both,1,No — it is up to date,0,0,4.0
+S01,5,Baichuan,model_only,1,Yes — minor update needed,1,0,3.0
+S01,6,Llama.cpp,volume_only,1,Yes — minor update needed,1,0,5.0
+S01,7,Bitter lesson,model_only,1,Yes — minor update needed,1,0,5.0
+S01,8,COL Group,model_only,0,No — it is up to date,0,0,1.0
+S01,9,Zarya of the Dawn,model_only,0,No — it is up to date,0,0,2.0
+S01,10,Raine v. OpenAI,model_only,1,Yes — substantial update needed,1,1,4.0
+S01,11,Andrej Karpathy,volume_only,0,Yes — minor update needed,1,0,5.0
+S02,1,Convolutional neural network,volume_only,0,No — it is up to date,0,0,5.0
+S02,2,Scale AI,volume_only,1,Yes — minor update needed,1,0,4.0
+S02,3,PyTorch,model_only,0,Yes — minor update needed,1,0,4.0
+S02,4,Artificial intelligence in spirituality,model_only,1,No — it is up to date,0,0,3.0
+S02,5,Stable Diffusion,volume_only,0,No — it is up to date,0,0,4.0
+S02,6,GPT-5,both,1,Yes — minor update needed,1,0,5.0
+S02,7,Devin AI,model_only,1,No — it is up to date,0,0,3.0
+S02,8,Graphics processing unit,volume_only,0,Yes — minor update needed,1,0,4.0
+S02,9,Pause Giant AI Experiments: An Open Letter,model_only,1,Yes — substantial update needed,1,1,4.0
+S02,10,TensorFlow Hub,model_only,0,No — it is up to date,0,0,2.0
+S02,11,Computer vision,volume_only,0,Yes — minor update needed,1,0,4.0
+S03,1,ByteDance,both,0,Yes — minor update needed,1,0,5.0
+S03,2,Stargate LLC,volume_only,0,Yes — minor update needed,1,0,5.0
+S03,3,Alex Krizhevsky,both,1,No — it is up to date,0,0,5.0
+S03,4,AI-generated content in American politics,model_only,1,Yes — substantial update needed,1,1,4.0
+S03,5,Dan Hendrycks,model_only,1,No — it is up to date,0,0,5.0
+S03,6,Google Antigravity,model_only,0,Yes — minor update needed,1,0,5.0
+S03,7,LaMDA,volume_only,0,Yes — minor update needed,1,0,3.0
+S03,8,Lighthill report,model_only,1,No — it is up to date,0,0,4.0
+S03,9,Deadbot,volume_only,0,Yes — minor update needed,1,0,4.0
+S03,10,Safe and Secure Innovation for Frontier Artificial Intelligence Models Act,model_only,0,No — it is up to date,0,0,5.0
+S03,11,Backpropagation,volume_only,1,No — it is up to date,0,0,5.0
+S04,1,High-Flyer,volume_only,0,No — it is up to date,0,0,5.0
+S04,2,Progress in artificial intelligence,model_only,1,Yes — substantial update needed,1,1,5.0
+S04,3,Alignment Research Center,model_only,1,Yes — minor update needed,1,0,5.0
+S04,4,Alexandr Wang,volume_only,1,No — it is up to date,0,0,5.0
+S04,5,Western Moldavia,volume_only,0,Yes — minor update needed,1,0,1.0
+S04,6,Baykar Bayraktar Kemankeş 1,model_only,0,Yes — minor update needed,1,0,2.0
+S04,7,Alice and Sparkle,model_only,0,No — it is up to date,0,0,2.0
+S04,8,Wayve,model_only,1,Yes — minor update needed,1,0,5.0
+S04,9,Character.ai,both,0,Yes — minor update needed,1,0,5.0
+S04,10,Silvio Savarese,both,1,No — it is up to date,0,0,4.0
+S04,11,Llama (language model),volume_only,0,Yes — minor update needed,1,0,5.0
+S05,1,ImageNet,model_only,1,Yes — minor update needed,1,0,4.0
+S05,2,Vector Institute (Canada),model_only,1,Yes — substantial update needed,1,1,3.0
+S05,3,Nick Frosst,volume_only,0,Yes — minor update needed,1,0,3.0
+S05,4,Glossary of artificial intelligence,model_only,1,Yes — minor update needed,1,0,3.0
+S05,5,"Nothing, Forever",model_only,0,Yes — minor update needed,1,0,2.0
+S05,6,Grok sexual deepfake scandal,volume_only,0,Yes — minor update needed,1,0,3.0
+S05,7,Emad Mostaque,model_only,0,Yes — substantial update needed,1,1,3.0
+S05,8,Artificial general intelligence,both,1,Yes — substantial update needed,1,1,5.0
+S05,9,GPT-3,volume_only,1,Yes — minor update needed,1,0,4.0
+S05,10,Taylor Swift deepfake pornography controversy,volume_only,0,Yes — minor update needed,1,0,2.0
+S05,11,It's the Most Terrible Time of the Year,both,0,No — it is up to date,0,0,2.0
+S06,1,Attention (machine learning),volume_only,0,No — it is up to date,0,0,5.0
+S06,2,Heart on My Sleeve (Ghostwriter977 song),model_only,0,No — it is up to date,0,0,4.0
+S06,3,GPT-5.1,volume_only,1,Yes — substantial update needed,1,1,5.0
+S06,4,Roman Yampolskiy,model_only,1,Yes — minor update needed,1,0,5.0
+S06,5,Tesla Robovan,model_only,1,No — it is up to date,0,0,3.0
+S06,6,John Hopfield,both,1,No — it is up to date,0,0,5.0
+S06,7,Attention Is All You Need,volume_only,0,Yes — minor update needed,1,0,5.0
+S06,8,Théâtre D'opéra Spatial,both,0,No — it is up to date,0,0,4.0
+S06,9,Cohere,volume_only,0,No — it is up to date,0,0,5.0
+S06,10,GPT-2,volume_only,1,No — it is up to date,0,0,5.0
+S06,11,Prem Akkaraju,model_only,0,Yes — substantial update needed,1,1,4.0
+S07,1,MGX Fund Management Limited,both,0,No — it is up to date,0,0,3.0
+S07,2,Context window,model_only,1,Yes — substantial update needed,1,1,5.0
+S07,3,John Schulman,volume_only,0,Yes — minor update needed,1,0,4.0
+S07,4,Existential risk from artificial intelligence,both,1,Yes — minor update needed,1,0,4.0
+S07,5,1X Technologies,model_only,0,No — it is up to date,0,0,5.0
+S07,6,AI-complete,model_only,1,Yes — minor update needed,1,0,4.0
+S07,7,Demis Hassabis,volume_only,0,Yes — minor update needed,1,0,5.0
+S07,8,Blackwell (microarchitecture),volume_only,0,Yes — minor update needed,1,0,5.0
+S07,9,AI washing,volume_only,0,Yes — minor update needed,1,0,2.0
+S07,10,The AI Doc: Or How I Became an Apocaloptimist,volume_only,1,No — it is up to date,0,0,2.0
+S07,11,Marcus Hutter,model_only,0,No — it is up to date,0,0,5.0
+S08,1,IBM Granite,model_only,1,Yes — substantial update needed,1,1,2.0
+S08,2,Deepfake pornography,volume_only,0,Yes — minor update needed,1,0,5.0
+S08,3,NeuralGarage,model_only,0,No — it is up to date,0,0,4.0
+S08,4,Harvey (software),model_only,1,Yes — minor update needed,1,0,3.0
+S08,5,Now and Then (Beatles song),volume_only,0,No — it is up to date,0,0,5.0
+S08,6,Sino-Native,model_only,0,Yes — substantial update needed,1,1,5.0
+S08,7,GPT-4,volume_only,1,Yes — minor update needed,1,0,4.0
+S08,8,"If Anyone Builds It, Everyone Dies",both,1,No — it is up to date,0,0,5.0
+S08,9,GPT-5.2,volume_only,0,Yes — minor update needed,1,0,2.0
+S08,10,AlphaGo,volume_only,0,Yes — minor update needed,1,0,4.0
